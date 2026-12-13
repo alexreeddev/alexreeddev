@@ -1,17 +1,17 @@
 ### Hi, I'm Alex
 
-Freelance developer. I build the boring-but-reliable things:
-web scrapers, Telegram bots, and automation scripts that don't fall over.
+Freelance developer. Что делаю: парсеры сайтов, телеграм-боты, скрипты
+автоматизации — и стараюсь делать так, чтобы они не падали через неделю.
 
-**Stack:** Python · JavaScript/Node · C#/.NET · SQL
+**Стек:** Python · JavaScript/Node · C#/.NET · SQL
 
-**Recent work** — [python-automation-portfolio](https://github.com/alexreeddev/python-automation-portfolio):
-retries-aware scrapers, an async Telegram price-alert bot with SQLite,
-a Playwright scraper for JS-heavy sites, and a Vue debugging demo.
+Основные работы — [python-automation-portfolio](https://github.com/alexreeddev/python-automation-portfolio):
+парсеры с ретраями, асинхронный телеграм-бот цен с SQLite,
+Playwright-скрапер для JS-сайтов, демо фикса зависающего лоадера на Vue.
 
-Also building [freelance-radar](https://github.com/alexreeddev/freelance-radar) —
-a 15-source job radar that runs 24/7 on GitHub Actions and pings me when a
-matching order appears. Dogfooding my own automation.
+Ещё веду [freelance-radar](https://github.com/alexreeddev/freelance-radar) —
+монитор заказов с 15 источников, крутится на GitHub Actions и присылает
+уведомления в телеграм.
 
-- 📫 Best way to reach me: the freelance platform you came from
-- 💸 Payments: USDT / USDC (TRC-20) or RU card
+- 📫 Быстрее всего отвечаю на бирже фриланса, откуда вы пришли
+- 💸 Оплата: USDT / USDC (TRC-20) или карта РФ
